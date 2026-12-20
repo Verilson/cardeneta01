@@ -63,3 +63,24 @@ Uma funcionalidade será considerada concluída quando cumprir os seguintes crit
 - O código tiver sido revisto por pelo menos um colega.
 - As alterações forem integradas na branch `main` através de Pull Request aprovado.
 - A documentação relacionada estiver actualizada, quando necessário.
+
+## 7. Regras do Quadro Kanban
+
+A equipa utilizará o GitHub Projects para visualizar e acompanhar o fluxo de trabalho.
+
+O quadro Kanban será organizado nas seguintes colunas:
+
+- **Product Backlog:** tarefas identificadas e ainda não seleccionadas para execução.
+- **A Fazer:** tarefas seleccionadas e prontas para serem iniciadas.
+- **Em Progresso:** tarefas em desenvolvimento.
+- **Em Revisão:** tarefas concluídas em desenvolvimento e aguardando revisão.
+- **Concluído:** tarefas revistas, aprovadas e integradas na branch principal.
+
+### 7.1 Políticas de Trabalho
+
+- Cada tarefa deverá estar associada a uma Issue no GitHub.
+- As Issues deverão ter um responsável e uma prioridade definida.
+- Cada membro deverá evitar iniciar várias tarefas simultaneamente.
+- As tarefas deverão passar pelas colunas de acordo com o seu estado real.
+- Uma tarefa só poderá ser considerada concluída depois da revisão e integração do código na branch `main`.
+- Os impedimentos deverão ser comunicados à equipa.

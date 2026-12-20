@@ -31,3 +31,21 @@ A equipa compromete-se a trabalhar com base nos seguintes valores:
 - **Transparência:** manter todos os membros informados sobre o progresso e as dificuldades.
 - **Respeito:** valorizar as opiniões e contribuições de todos os membros.
 - **Melhoria contínua:** identificar dificuldades e procurar melhorar o processo de trabalho em cada Sprint.
+- ## 4. Eventos Scrum
+
+A equipa utilizará os seguintes eventos Scrum durante o desenvolvimento do projecto:
+
+### 4.1 Sprint
+Período de trabalho com duração definida, durante o qual a equipa desenvolve um incremento funcional do produto.
+
+### 4.2 Sprint Planning
+Reunião realizada no início de cada Sprint para definir o objectivo da Sprint, seleccionar as tarefas e organizar o trabalho.
+
+### 4.3 Daily Scrum
+Reunião diária de acompanhamento, com o objectivo de verificar o progresso em direcção ao objectivo da Sprint e identificar possíveis impedimentos.
+
+### 4.4 Sprint Review
+Reunião realizada no final de cada Sprint para apresentar e avaliar o incremento desenvolvido.
+
+### 4.5 Sprint Retrospective
+Reunião realizada no final de cada Sprint para analisar o processo de trabalho e identificar melhorias para a Sprint seguinte.

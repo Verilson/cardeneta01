@@ -84,3 +84,19 @@ O quadro Kanban será organizado nas seguintes colunas:
 - As tarefas deverão passar pelas colunas de acordo com o seu estado real.
 - Uma tarefa só poderá ser considerada concluída depois da revisão e integração do código na branch `main`.
 - Os impedimentos deverão ser comunicados à equipa.
+
+  ## 8. Combinação de Scrum e Kanban
+
+A equipa utilizará Scrum como framework principal para organizar o desenvolvimento do projecto, dividindo o trabalho em cinco Sprints com objectivos definidos.
+
+O Kanban será utilizado como método de gestão e visualização do fluxo de trabalho através do GitHub Projects.
+
+A combinação será realizada da seguinte forma:
+
+- O Scrum será utilizado para organizar o trabalho em Sprints, realizar os eventos e avaliar os incrementos desenvolvidos.
+- O Kanban permitirá acompanhar visualmente o estado das Issues.
+- O quadro Kanban será actualizado sempre que uma tarefa mudar de estado.
+- Os limites de trabalho em progresso (WIP) serão utilizados para evitar a acumulação de tarefas em desenvolvimento.
+- As métricas de fluxo serão analisadas em cada Sprint para avaliar o desempenho da equipa e identificar melhorias.
+
+Desta forma, Scrum e Kanban serão utilizados de forma complementar para melhorar a organização, a transparência e a entrega contínua de valor.

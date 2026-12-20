@@ -49,3 +49,17 @@ Reunião realizada no final de cada Sprint para apresentar e avaliar o increment
 
 ### 4.5 Sprint Retrospective
 Reunião realizada no final de cada Sprint para analisar o processo de trabalho e identificar melhorias para a Sprint seguinte.
+## 5. Product Goal
+
+Desenvolver uma aplicação digital que permita ao Coordenador de Turno gerir turmas e alunos, registar ocorrências escolares envolvendo um ou vários alunos, documentar as medidas aplicadas e consultar o histórico dos alunos, garantindo o acesso às funcionalidades de acordo com os perfis dos utilizadores.
+
+## 6. Definition of Done (DoD)
+
+Uma funcionalidade será considerada concluída quando cumprir os seguintes critérios:
+
+- O código da funcionalidade estiver implementado.
+- A funcionalidade cumprir os requisitos definidos na respectiva Issue.
+- Os testes necessários forem realizados com sucesso.
+- O código tiver sido revisto por pelo menos um colega.
+- As alterações forem integradas na branch `main` através de Pull Request aprovado.
+- A documentação relacionada estiver actualizada, quando necessário.

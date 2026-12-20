@@ -48,3 +48,22 @@ A preencher com o registo das revisões de código realizadas entre os membros d
 - **Throughput:** A preencher.
 - **Idade do item mais antigo em curso:** A preencher.
 - **Tempo de ciclo de três Issues:** A preencher.
+
+  ### Responsabilidades dos membros na Sprint 1
+
+**Derick Luvumbo — Scrum Master e Developer**
+- Coordenar o levantamento dos requisitos, com a participação de toda a equipa.
+- Organizar os resultados do levantamento.
+- Participar na modelação e arquitectura do sistema.
+
+**Olávio da Silva — Product Owner e Developer**
+- Participar no levantamento e validação dos requisitos.
+- Documentar os requisitos funcionais e não funcionais.
+- Participar na modelação e arquitectura do sistema.
+
+**Verilson Caninole — Developer**
+- Participar no levantamento e validação dos requisitos.
+- Apoiar na identificação das entidades e regras de negócio.
+- Participar na modelação e arquitectura do sistema.
+
+**Nota:** O levantamento e a validação dos requisitos são actividades colectivas. As responsabilidades individuais representam a distribuição do trabalho e não limitam a participação dos restantes membros.

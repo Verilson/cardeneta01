@@ -24,7 +24,7 @@ A equipa irá analisar os requisitos funcionais e não funcionais, identificar o
 |---|---|---|---|
 | 20/12/2026 | A preencher | A preencher | A preencher |
 | 21/12/2026 | A preencher | A preencher | A preencher |
-| 22/12/2026 | A preencher | A preencher | A preencher |
+| 22/12/2026 | Definimos os todos os requisitos | Validação do levantamento dos requisitos e o PR | A divergência de horário entre os membros atrasou a daily |
 | 23/12/2026 | A preencher | A preencher | A preencher |
 
 ## 6. Sprint Review

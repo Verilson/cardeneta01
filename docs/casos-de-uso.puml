@@ -1,0 +1,37 @@
+@startuml
+left to right direction
+actor Coordenador as C
+actor Administrador as A
+actor "Direcção" as D
+rectangle "Caderneta Digital" {
+  usecase "Autenticar" as U1
+  usecase "Gerir contas" as U2
+  usecase "Gerir turnos, cursos,\nclasses e turmas" as U3
+  usecase "Gerir alunos" as U4
+  usecase "Pesquisar alunos" as U5
+  usecase "Registar ocorrência" as U6
+  usecase "Registar testemunhas\ne intervenientes" as U7
+  usecase "Anular ocorrência" as U8
+  usecase "Registar medida" as U9
+  usecase "Actualizar estado\nda medida" as U10
+  usecase "Consultar histórico" as U11
+  usecase "Gerir encarregados\ne contactos" as U12
+  usecase "Consultar relatórios" as U13
+}
+C -- U1
+A -- U1
+D -- U1
+A -- U2
+A -- U3
+C -- U4
+C -- U5
+C -- U6
+C -- U7
+C -- U8
+C -- U9
+C -- U10
+C -- U11
+C -- U12
+C -- U13
+D -- U13
+@enduml

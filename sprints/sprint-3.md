@@ -1,52 +1,41 @@
-# Sprint 3 — Autenticação, Turmas e Alunos
+# Sprint 3 - Autenticação, Turmas e Alunos
 
-## 1. Período
+## 1. Identificação
+- **Projecto:** Caderneta Digital do Coordenador de Turno
+- **Data de início:** 28/12/2026
+- **Data de término:** 31/12/2026
+- **Scrum Master:** Derick Luvumbo
+- **Product Owner:** Olávio da Silva
+- **Developers:** Derick Luvumbo, Olávio da Silva e Verilson Caninole
 
-**Data de início:** 28/12/2026  
-**Data de término:** 31/12/2026  
-**Duração:** 4 dias
+## 2. Objectivo da Sprint
 
-## 2. Sprint Goal
+Implementar as funcionalidades de autenticação de utilizadores e gestão de turmas e alunos, garantindo a preparação do ambiente de desenvolvimento, a integração com a base de dados PostgreSQL e o funcionamento das principais funcionalidades previstas.
 
-Implementar as funcionalidades de autenticação de utilizadores e gestão de turmas e alunos, garantindo o acesso ao sistema de acordo com os perfis definidos e a organização dos dados escolares.
+## 3. Issues seleccionadas
+- [ ] **Issue #1 — Implementar autenticação de utilizadores.**
+- [ ] **Issue #2 — Implementar gestão de turmas e alunos.**
 
-## 3. Sprint Backlog
+## 4. Planeamento da Sprint
 
-### Issue #1 — Implementar autenticação de utilizadores
+A equipa irá desenvolver as funcionalidades de autenticação e gestão de turmas e alunos, distribuindo as actividades através das sub-issues associadas às Issues seleccionadas.
 
-**Objectivo:** permitir que os utilizadores acedam à Caderneta Digital através de um processo de autenticação seguro e de acordo com os seus perfis.
+### 4.1. Sub-issues da Issue #1 — Implementar autenticação de utilizadores
 
-| Sub-Issue | Descrição | Responsável | Estado |
-|---|---|---|---|
-| A confirmar | Configurar Prisma e base de dados | Equipa | Por iniciar |
-| A confirmar | Implementar serviço de autenticação | Verilson | Por iniciar |
-| A confirmar | Criar rotas de autenticação | Derick | Por iniciar |
-| A confirmar | Implementar controlo de acesso por perfil | Olávio | Por iniciar |
-| A confirmar | Desenvolver interface de login | Olávio | Por iniciar |
-| A confirmar | Integrar e testar autenticação | Equipa | Por iniciar |
+| Sub-issue | Responsável |
+|---|---|
+| Configurar Prisma e ligação à base de dados | Todos |
+| Implementar serviço de autenticação | Verilson Caninole |
+| Criar rotas de autenticação | Derick Luvumbo |
+| Implementar controlo de acesso por perfil | Olávio da Silva |
+| Desenvolver interface de login | Olávio da Silva |
+| Integrar e testar autenticação | Todos |
 
-### Issue #2 — Implementar gestão de turmas e alunos
+**Nota:** A configuração do Prisma será realizada individualmente por cada Developer no seu próprio computador, utilizando a mesma estrutura e configuração do projecto.
 
-**Objectivo:** permitir a gestão dos dados das turmas e dos alunos, incluindo o registo, a consulta e a organização dos alunos nas respectivas turmas.
+### 4.2. Sub-issues da Issue #2 — Implementar gestão de turmas e alunos
 
-| Actividade | Responsável | Estado |
-|---|---|---|
-| Confirmar os requisitos de gestão de turmas e alunos | A confirmar | Por iniciar |
-| Preparar os modelos de dados necessários | A confirmar | Por iniciar |
-| Implementar a gestão de turmas | A confirmar | Por iniciar |
-| Implementar a gestão de alunos | A confirmar | Por iniciar |
-| Associar alunos às respectivas turmas | A confirmar | Por iniciar |
-| Integrar e testar as funcionalidades | Equipa | Por iniciar |
-
-## 4. Sprint Planning
-
-**Data:** A preencher.
-
-**Participantes:** Derick Luvumbo, Olávio da Silva e Verilson Caninole.
-
-**Objectivo da reunião:** definir o trabalho da Sprint, seleccionar as tarefas das Issues #1 e #2, distribuir responsabilidades e estabelecer os critérios de aceitação.
-
-**Decisões tomadas:** A preencher.
+As sub-issues e os respectivos responsáveis serão registados de acordo com a distribuição definida pela equipa no GitHub.
 
 ## 5. Daily Scrum
 
@@ -59,47 +48,84 @@ Implementar as funcionalidades de autenticação de utilizadores e gestão de tu
 
 ## 6. Sprint Review
 
-**Data:** A preencher.
+A Sprint Review será realizada no final da Sprint, com o objectivo de apresentar e avaliar o incremento desenvolvido pela equipa, verificar o cumprimento do objectivo e recolher feedback do Product Owner.
 
-**Participantes:** A preencher.
+### 6.1. Funcionalidades previstas para apresentação
+- Configuração do Prisma e ligação à base de dados PostgreSQL.
+- Implementação do serviço de autenticação.
+- Criação das rotas de autenticação.
+- Implementação do controlo de acesso por perfil.
+- Desenvolvimento da interface de login.
+- Funcionalidades de gestão de turmas e alunos.
 
-### Resultados apresentados
-A preencher.
-
-### Funcionalidades concluídas
-A preencher.
-
-### Trabalho não concluído
-A preencher.
-
-### Feedback recebido
-A preencher.
+### 6.2. Resultados da Sprint Review
+- **Funcionalidades concluídas:** A preencher após a demonstração.
+- **Funcionalidades não concluídas:** A preencher.
+- **Feedback do Product Owner:** A preencher.
+- **Alterações ou novas necessidades identificadas:** A preencher.
+- **Decisões tomadas:** A preencher.
 
 ## 7. Sprint Retrospective
 
-### O que correu bem?
-A preencher.
+A Sprint Retrospective será realizada depois da Sprint Review, com o objectivo de analisar a forma como a equipa trabalhou, identificar dificuldades e definir melhorias para as próximas Sprints.
 
-### O que correu mal?
-A preencher.
+### 7.1. Análise da equipa
 
-### O que devemos melhorar na próxima Sprint?
-A preencher.
+| Aspecto | Registo |
+|---|---|
+| O que correu bem? | A preencher pela equipa. |
+| O que não correu bem? | A preencher pela equipa. |
+| Que dificuldades encontrámos? | A preencher pela equipa. |
+| O que podemos melhorar? | A preencher pela equipa. |
 
-## 8. Incremento da Sprint
+### 7.2. Plano de melhoria
 
-Descrever o incremento efectivamente produzido durante a Sprint, considerando as funcionalidades de autenticação, gestão de turmas e gestão de alunos.
+| Acção de melhoria | Responsável | Prazo |
+|---|---|---|
+| A definir pela equipa | A definir | A definir |
 
-**Incremento:** A preencher.
+## 8. Contribuições dos membros
 
-## 9. Definition of Done (DoD)
+| Membro | Contribuições |
+|---|---|
+| Derick Luvumbo | Configuração do Prisma, criação das rotas de autenticação e participação na integração e nos testes. |
+| Olávio da Silva | Configuração do Prisma, implementação do controlo de acesso por perfil, desenvolvimento da interface de login e participação na integração e nos testes. |
+| Verilson Caninole | Configuração do Prisma, implementação do serviço de autenticação e participação na integração e nos testes. |
 
-Uma tarefa será considerada concluída quando:
+*As contribuições serão actualizadas de acordo com o trabalho efectivamente realizado por cada membro.*
 
-- [ ] A implementação estiver realizada.
-- [ ] Os critérios de aceitação forem cumpridos.
-- [ ] Os testes necessários forem realizados.
-- [ ] O código for revisto.
-- [ ] A Pull Request for aprovada e integrada, quando aplicável.
-- [ ] A Issue e o Kanban forem actualizados.
+## 9. Revisão de código
 
+A preencher com o registo das revisões de código realizadas entre os membros da equipa.
+
+| Pull Request | Autor | Revisor | Resultado |
+|---|---|---|---|
+| A preencher | A preencher | A preencher | A preencher |
+
+## 10. Métricas Kanban
+- **WIP máximo:** A preencher.
+- **Throughput:** A preencher.
+- **Idade do item mais antigo em curso:** A preencher.
+- **Tempo de ciclo das Issues:** A preencher.
+
+## 11. Responsabilidades dos membros na Sprint 3
+
+**Derick Luvumbo — Scrum Master e Developer**
+- Configurar o Prisma e a ligação à base de dados no seu computador.
+- Criar as rotas de autenticação.
+- Participar na integração e nos testes do sistema.
+- Coordenar as actividades da equipa durante a Sprint.
+
+**Olávio da Silva — Product Owner e Developer**
+- Configurar o Prisma e a ligação à base de dados no seu computador.
+- Implementar o controlo de acesso por perfil.
+- Desenvolver a interface de login.
+- Participar na integração e nos testes do sistema.
+- Acompanhar os requisitos e avaliar o incremento na Sprint Review.
+
+**Verilson Caninole — Developer**
+- Configurar o Prisma e a ligação à base de dados no seu computador.
+- Implementar o serviço de autenticação.
+- Participar na integração e nos testes do sistema.
+
+**Nota:** A configuração do Prisma e a integração e os testes são responsabilidades colectivas. Cada membro deve contribuir para o objectivo da Sprint, respeitando a distribuição das actividades acordada pela equipa.

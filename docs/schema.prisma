@@ -13,6 +13,11 @@ enum Perfil {
   DIRECCAO
 }
 
+enum EstadoUtilizador {
+  ACTIVO
+  INACTIVO
+}
+
 enum EstadoAluno {
   ACTIVO
   TRANSFERIDO
@@ -44,6 +49,7 @@ model Utilizador {
   email        String                @unique
   passwordHash String
   perfil       Perfil
+  estado       EstadoUtilizador      @default(ACTIVO)
   ocorrencias  Ocorrencia[]
   contactos    ContactoEncarregado[]
 }

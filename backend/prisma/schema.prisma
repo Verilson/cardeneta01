@@ -1,0 +1,183 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Perfil {
+  ADMIN
+  COORDENADOR
+  DIRECCAO
+}
+
+enum EstadoUtilizador {
+  ACTIVO
+  INACTIVO
+}
+
+enum EstadoAluno {
+  ACTIVO
+  TRANSFERIDO
+  DESISTENTE
+}
+
+enum EstadoMedida {
+  PENDENTE
+  EM_CUMPRIMENTO
+  CUMPRIDA
+  NAO_CUMPRIDA
+}
+
+enum PapelParticipante {
+  TESTEMUNHA
+  INTERVENIENTE
+}
+
+enum TipoParticipante {
+  ALUNO
+  PROFESSOR
+  FUNCIONARIO
+  OUTRO
+}
+
+model Utilizador {
+  id           Int                   @id @default(autoincrement())
+  nome         String
+  email        String                @unique
+  passwordHash String
+  perfil       Perfil
+  estado       EstadoUtilizador      @default(ACTIVO)
+  ocorrencias  Ocorrencia[]
+  contactos    ContactoEncarregado[]
+}
+
+model Turno {
+  id     Int     @id @default(autoincrement())
+  nome   String  @unique
+  turmas Turma[]
+}
+
+model Curso {
+  id     Int     @id @default(autoincrement())
+  nome   String  @unique
+  turmas Turma[]
+}
+
+model Classe {
+  id     Int     @id @default(autoincrement())
+  nome   String  @unique
+  turmas Turma[]
+}
+
+model Turma {
+  id         Int     @id @default(autoincrement())
+  codigo     String  @unique
+  anoLectivo String
+  turnoId    Int
+  cursoId    Int
+  classeId   Int
+  turno      Turno   @relation(fields: [turnoId], references: [id])
+  curso      Curso   @relation(fields: [cursoId], references: [id])
+  classe     Classe  @relation(fields: [classeId], references: [id])
+  alunos     Aluno[]
+}
+
+model Aluno {
+  id             Int                   @id @default(autoincrement())
+  numeroProcesso String                @unique
+  nome           String
+  estado         EstadoAluno           @default(ACTIVO)
+  turmaId        Int
+  turma          Turma                 @relation(fields: [turmaId], references: [id])
+  ocorrencias    OcorrenciaAluno[]
+  encarregados   AlunoEncarregado[]
+  contactos      ContactoEncarregado[]
+
+  @@index([nome])
+}
+
+model Encarregado {
+  id        Int                   @id @default(autoincrement())
+  nome      String
+  telefone  String
+  alunos    AlunoEncarregado[]
+  contactos ContactoEncarregado[]
+}
+
+model AlunoEncarregado {
+  alunoId       Int
+  encarregadoId Int
+  parentesco    String
+  aluno         Aluno       @relation(fields: [alunoId], references: [id])
+  encarregado   Encarregado @relation(fields: [encarregadoId], references: [id])
+
+  @@id([alunoId, encarregadoId])
+}
+
+model ContactoEncarregado {
+  id             Int        @id @default(autoincrement())
+  data           DateTime
+  meio           String
+  resumo         String
+  alunoId        Int
+  encarregadoId  Int
+  registadoPorId Int
+  aluno          Aluno      @relation(fields: [alunoId], references: [id])
+  encarregado    Encarregado @relation(fields: [encarregadoId], references: [id])
+  registadoPor   Utilizador @relation(fields: [registadoPorId], references: [id])
+}
+
+model TipoOcorrencia {
+  id          Int          @id @default(autoincrement())
+  nome        String       @unique
+  ocorrencias Ocorrencia[]
+}
+
+model Ocorrencia {
+  id             Int               @id @default(autoincrement())
+  dataHora       DateTime
+  local          String
+  descricao      String
+  anuladaEm      DateTime?
+  motivoAnulacao String?
+  tipoId         Int
+  criadoPorId    Int
+  tipo           TipoOcorrencia    @relation(fields: [tipoId], references: [id])
+  criadoPor      Utilizador        @relation(fields: [criadoPorId], references: [id])
+  alunos         OcorrenciaAluno[]
+  participantes  Participante[]
+}
+
+model OcorrenciaAluno {
+  ocorrenciaId Int
+  alunoId      Int
+  ocorrencia   Ocorrencia @relation(fields: [ocorrenciaId], references: [id])
+  aluno        Aluno      @relation(fields: [alunoId], references: [id])
+  medidas      Medida[]
+
+  @@id([ocorrenciaId, alunoId])
+}
+
+model Participante {
+  id           Int               @id @default(autoincrement())
+  nome         String
+  tipo         TipoParticipante
+  papel        PapelParticipante
+  ocorrenciaId Int
+  ocorrencia   Ocorrencia        @relation(fields: [ocorrenciaId], references: [id])
+}
+
+model Medida {
+  id              Int             @id @default(autoincrement())
+  descricao       String
+  dataAplicacao   DateTime        @default(now())
+  prazo           DateTime?
+  estado          EstadoMedida    @default(PENDENTE)
+  ocorrenciaId    Int
+  alunoId         Int
+  ocorrenciaAluno OcorrenciaAluno @relation(fields: [ocorrenciaId, alunoId], references: [ocorrenciaId, alunoId])
+}
+

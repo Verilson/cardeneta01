@@ -41,9 +41,9 @@ As sub-issues e os respectivos responsáveis serão registados de acordo com a d
 
 | Data | O que foi realizado? | O que será realizado? | Impedimentos |
 |---|---|---|---|
-| 28/12/2026 | A preencher | A preencher | A preencher |
+| 28/12/2026 |A preencher | A preencher | A preencher |
 | 29/12/2026 | A preencher | A preencher | A preencher |
-| 30/12/2026 | A preencher | A preencher | A preencher |
+| 30/12/2026 |  Configurei  o Prisma + PostgreSQL local, criei a micração inicial, o seed fictício e o campo "estado" em utilizador (Basicamente o PR #36). Também criei as rotas de autenticação, validação do Zod, sessão httpOlnly e alguns testes no postgreSQL(Basicamente PR #37) | Vou rever/intergrar os PRs #36 e #37 com o Verilson e o Olávio. Apoiar nos testes de integração e avançar para US02/US03 | O repositório ainda está private e falta atribuir responsáveis às issues #2, #3, #4, #5 e #9 |
 | 31/12/2026 | A preencher | A preencher | A preencher |
 
 ## 6. Sprint Review

@@ -15,8 +15,8 @@ Implementar as funcionalidades de autenticação de utilizadores e gestão de tu
 
 ## 3\. Issues seleccionadas
 
-* \[ ] **Issue #1 — Implementar autenticação de utilizadores.**
-* \[ ] **Issue #2 — Implementar gestão de turmas e alunos.**
+* [ ] **Issue #1 — Implementar autenticação de utilizadores.**
+* [ ] **Issue #2 — Implementar gestão de turmas e alunos.**
 
 ## 4\. Planeamento da Sprint
 
@@ -45,8 +45,8 @@ As sub-issues e os respectivos responsáveis serão registados de acordo com a d
 |-|-|-|-|
 |28/12/2026|A preencher|A preencher|A preencher|
 |29/12/2026|A preencher|A preencher|A preencher|
-|30/12/2026|Configurei  o Prisma + PostgreSQL local, criei a micração inicial, o seed fictício e o campo "estado" em utilizador (Basicamente o PR #36). Também criei as rotas de autenticação, validação do Zod, sessão httpOlnly e alguns testes no postgreSQL(Basicamente PR #37)|Vou rever/intergrar os PRs #36 e #37 com o Verilson e o Olávio. Apoiar nos testes de integração e avançar para US02/US03|O repositório ainda está private e falta atribuir responsáveis às issues #2, #3, #4, #5 e #9|
-|31/12/2026| Olávio: concluí o backend da #3 (registar, listar e consultar ocorrências, PR #40, já na main) e da #4 (registar e consultar medidas, com testes), a aguardar revisão.|Abrir ou acompanhar o PR da #4, pedir revisão e avançar para o frontend da #3 e da #4.|Falta a interface das duas issues e a revisão do PR da #4.g|
+|30/12/2026|Configurei o Prisma e o PostgreSQL localmente, criei a migração inicial, o seed fictício e o campo "estado" no utilizador (PR #36). Também criei as rotas de autenticação, implementei a validação com Zod, configurei a sessão com o atributo HttpOnly e realizei alguns testes no PostgreSQL (PR #37).|Vou rever e integrar os PRs #36 e #37 com o Verilson e o Olávio. Apoiar nos testes de integração e avançar para US02/US03.|O repositório ainda está privado e falta atribuir responsáveis às issues #2, #3, #4, #5 e #9.|
+|31/12/2026|Olávio: concluí o backend da #3 (registar, listar e consultar ocorrências, PR #40, já na main) e da #4 (registar e consultar medidas, com testes), estando esta última a aguardar revisão.|Abrir ou acompanhar o PR da #4, solicitar revisão e avançar para o frontend das issues #3 e #4.|Falta desenvolver a interface das duas issues e obter a revisão do PR da #4.|
 
 ## 6\. Sprint Review
 
@@ -137,4 +137,3 @@ A preencher com o registo das revisões de código realizadas entre os membros d
 * Participar na integração e nos testes do sistema.
 
 **Nota:** A configuração do Prisma e a integração e os testes são responsabilidades colectivas. Cada membro deve contribuir para o objectivo da Sprint, respeitando a distribuição das actividades acordada pela equipa.
-

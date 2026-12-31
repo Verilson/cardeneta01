@@ -302,6 +302,11 @@ Contrato partilhado entre backend e frontend para permitir desenvolvimento em pa
   - `422` se `prazo` for anterior a `dataAplicacao` (US08).
   - `422` se a ocorrência estiver anulada.
 
+### `GET /api/v1/ocorrencias/:ocorrenciaId/medidas` (US08 · RF12)
+- **Acesso:** `COORDENADOR`
+- **Resposta `200`:** `{ "data": [ ... ] }` com as medidas da ocorrência, da mais recente para a mais antiga (lista vazia se não houver).
+- **Erro:** `404` se ocorrência inexistente.
+
 ### `PATCH /api/v1/medidas/:id/estado` (US09 · RF13)
 - **Acesso:** `COORDENADOR`
 - **Corpo:**

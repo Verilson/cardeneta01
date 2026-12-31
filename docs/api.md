@@ -1,6 +1,6 @@
 # Contrato da API: Caderneta Digital
 
-Contrato partilhado entre backend e frontend para permitir desenvolvimento em paralelo. Alinhado com [arquitectura.md](./arquitectura.md), [requisitos.md](./requisitos.md) e [schema.prisma](./schema.prisma).
+Contrato partilhado entre backend e frontend para permitir desenvolvimento em paralelo. Alinhado com [arquitectura.md](./arquitectura.md), [requisitos.md](./requisitos.md) e [schema.prisma](../backend/prisma/schema.prisma).
 
 > Todos os exemplos deste documento usam **dados fictícios** (Lei n.º 22/11).
 

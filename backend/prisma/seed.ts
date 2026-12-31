@@ -65,7 +65,7 @@ async function main() {
     create: { nome: '11.ª Classe' },
   })
 
-  await prisma.turma.upsert({
+  const turma11A = await prisma.turma.upsert({
     where: { codigo: 'IG-11A' },
     update: {},
     create: {
@@ -76,6 +76,32 @@ async function main() {
       classeId: classe11.id,
     },
   })
+
+  const turma11B = await prisma.turma.upsert({
+    where: { codigo: 'IG-11B' },
+    update: {},
+    create: {
+      codigo: 'IG-11B',
+      anoLectivo: '2026/2027',
+      turnoId: turnoManha.id,
+      cursoId: cursoInfo.id,
+      classeId: classe11.id,
+    },
+  })
+
+  // Alunos fictícios de duas turmas
+  const alunos = [
+    { numeroProcesso: 'PROC-2026-001', nome: 'Beatriz Fictícia', turmaId: turma11A.id },
+    { numeroProcesso: 'PROC-2026-002', nome: 'Daniel Fictício', turmaId: turma11A.id },
+    { numeroProcesso: 'PROC-2026-003', nome: 'Elisa Fictícia', turmaId: turma11B.id },
+  ]
+  for (const aluno of alunos) {
+    await prisma.aluno.upsert({
+      where: { numeroProcesso: aluno.numeroProcesso },
+      update: {},
+      create: aluno,
+    })
+  }
 
   for (const nome of ['Indisciplina', 'Atraso', 'Agressão', 'Falta de material']) {
     await prisma.tipoOcorrencia.upsert({

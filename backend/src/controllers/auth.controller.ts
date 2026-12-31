@@ -1,11 +1,17 @@
+
 import type { NextFunction, Request, Response } from 'express'
 import { ErroApp } from '../middleware/erro'
-import { loginSchema } from '../schemas/auth.schema'
+import {
+  loginSchema,
+  registoSchema,
+} from '../schemas/auth.schema'
 import {
   autenticarUtilizador,
+  criarUtilizador,
   obterUtilizadorPorId,
 } from '../services/auth.service'
 
+// Inicia a sessão de um utilizador.
 export async function login(
   req: Request,
   res: Response,
@@ -13,13 +19,16 @@ export async function login(
 ): Promise<void> {
   try {
     const dados = loginSchema.parse(req.body)
-    const utilizador = await autenticarUtilizador(dados.email, dados.password)
+    const utilizador = await autenticarUtilizador(
+      dados.email,
+      dados.password,
+    )
 
     if (!utilizador) {
       throw new ErroApp(
         401,
         'CREDENCIAIS_INVALIDAS',
-        'E-mail ou palavra-passe incorrectos. Verifique os dados e tente novamente.',
+        'E-mail ou palavra-passe incorrectos.',
       )
     }
 
@@ -29,6 +38,7 @@ export async function login(
           reject(err)
           return
         }
+
         req.session.utilizador = utilizador
         resolve()
       })
@@ -40,6 +50,32 @@ export async function login(
   }
 }
 
+// Cria uma conta através de um administrador autenticado.
+export async function registar(
+  req: Request,
+  res: Response,
+  next: NextFunction,
+): Promise<void> {
+  try {
+    const dados = registoSchema.parse(req.body)
+
+    const utilizador = await criarUtilizador(
+      dados.nome,
+      dados.email,
+      dados.password,
+      dados.perfil,
+    )
+
+    res.status(201).json({
+      data: utilizador,
+      mensagem: 'Utilizador criado com sucesso.',
+    })
+  } catch (err) {
+    next(err)
+  }
+}
+
+// Termina a sessão actual.
 export async function logout(
   req: Request,
   res: Response,
@@ -52,6 +88,7 @@ export async function logout(
           reject(err)
           return
         }
+
         resolve()
       })
     })
@@ -70,6 +107,7 @@ export async function logout(
   }
 }
 
+// Devolve os dados do utilizador autenticado.
 export async function me(
   req: Request,
   res: Response,
@@ -77,6 +115,7 @@ export async function me(
 ): Promise<void> {
   try {
     const sessao = req.session.utilizador
+
     if (!sessao) {
       throw new ErroApp(
         401,
@@ -86,8 +125,10 @@ export async function me(
     }
 
     const utilizador = await obterUtilizadorPorId(sessao.id)
+
     if (!utilizador) {
       req.session.destroy(() => undefined)
+
       throw new ErroApp(
         401,
         'NAO_AUTENTICADO',
